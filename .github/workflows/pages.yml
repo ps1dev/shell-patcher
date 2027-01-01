@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@v7
       # index.html is hand-written and self-contained, so there is nothing to
       # build and the repository root is the site.
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: .
       - id: deployment
